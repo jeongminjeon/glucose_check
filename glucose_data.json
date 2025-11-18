@@ -1,0 +1,252 @@
+{
+  "foods": [
+    {
+      "name": "apple",
+      "glycemicIndex": 36,
+      "glycemicLoad": 6,
+      "servingSize": "1 medium (182g)"
+    },
+    {
+      "name": "banana",
+      "glycemicIndex": 51,
+      "glycemicLoad": 13,
+      "servingSize": "1 medium (118g)"
+    },
+    {
+      "name": "orange",
+      "glycemicIndex": 42,
+      "glycemicLoad": 5,
+      "servingSize": "1 medium (131g)"
+    },
+    {
+      "name": "bread",
+      "glycemicIndex": 75,
+      "glycemicLoad": 10,
+      "servingSize": "1 slice (30g)"
+    },
+    {
+      "name": "white bread",
+      "glycemicIndex": 75,
+      "glycemicLoad": 10,
+      "servingSize": "1 slice (30g)"
+    },
+    {
+      "name": "whole wheat bread",
+      "glycemicIndex": 69,
+      "glycemicLoad": 9,
+      "servingSize": "1 slice (30g)"
+    },
+    {
+      "name": "rice",
+      "glycemicIndex": 73,
+      "glycemicLoad": 23,
+      "servingSize": "1 cup cooked (158g)"
+    },
+    {
+      "name": "white rice",
+      "glycemicIndex": 73,
+      "glycemicLoad": 23,
+      "servingSize": "1 cup cooked (158g)"
+    },
+    {
+      "name": "brown rice",
+      "glycemicIndex": 68,
+      "glycemicLoad": 16,
+      "servingSize": "1 cup cooked (158g)"
+    },
+    {
+      "name": "pasta",
+      "glycemicIndex": 50,
+      "glycemicLoad": 25,
+      "servingSize": "1 cup cooked (140g)"
+    },
+    {
+      "name": "spaghetti",
+      "glycemicIndex": 48,
+      "glycemicLoad": 22,
+      "servingSize": "1 cup cooked (140g)"
+    },
+    {
+      "name": "potato",
+      "glycemicIndex": 78,
+      "glycemicLoad": 21,
+      "servingSize": "1 medium (150g)"
+    },
+    {
+      "name": "sweet potato",
+      "glycemicIndex": 63,
+      "glycemicLoad": 17,
+      "servingSize": "1 medium (130g)"
+    },
+    {
+      "name": "corn",
+      "glycemicIndex": 52,
+      "glycemicLoad": 15,
+      "servingSize": "1 cup (154g)"
+    },
+    {
+      "name": "carrot",
+      "glycemicIndex": 39,
+      "glycemicLoad": 2,
+      "servingSize": "1 medium (61g)"
+    },
+    {
+      "name": "broccoli",
+      "glycemicIndex": 15,
+      "glycemicLoad": 1,
+      "servingSize": "1 cup (91g)"
+    },
+    {
+      "name": "lettuce",
+      "glycemicIndex": 15,
+      "glycemicLoad": 0,
+      "servingSize": "1 cup shredded (36g)"
+    },
+    {
+      "name": "tomato",
+      "glycemicIndex": 15,
+      "glycemicLoad": 1,
+      "servingSize": "1 medium (123g)"
+    },
+    {
+      "name": "chicken",
+      "glycemicIndex": 0,
+      "glycemicLoad": 0,
+      "servingSize": "3 oz (85g)"
+    },
+    {
+      "name": "beef",
+      "glycemicIndex": 0,
+      "glycemicLoad": 0,
+      "servingSize": "3 oz (85g)"
+    },
+    {
+      "name": "fish",
+      "glycemicIndex": 0,
+      "glycemicLoad": 0,
+      "servingSize": "3 oz (85g)"
+    },
+    {
+      "name": "salmon",
+      "glycemicIndex": 0,
+      "glycemicLoad": 0,
+      "servingSize": "3 oz (85g)"
+    },
+    {
+      "name": "egg",
+      "glycemicIndex": 0,
+      "glycemicLoad": 0,
+      "servingSize": "1 large (50g)"
+    },
+    {
+      "name": "milk",
+      "glycemicIndex": 31,
+      "glycemicLoad": 4,
+      "servingSize": "1 cup (244g)"
+    },
+    {
+      "name": "yogurt",
+      "glycemicIndex": 33,
+      "glycemicLoad": 4,
+      "servingSize": "1 cup (245g)"
+    },
+    {
+      "name": "cheese",
+      "glycemicIndex": 0,
+      "glycemicLoad": 0,
+      "servingSize": "1 oz (28g)"
+    },
+    {
+      "name": "pizza",
+      "glycemicIndex": 60,
+      "glycemicLoad": 18,
+      "servingSize": "1 slice (107g)"
+    },
+    {
+      "name": "burger",
+      "glycemicIndex": 66,
+      "glycemicLoad": 17,
+      "servingSize": "1 burger (150g)"
+    },
+    {
+      "name": "french fries",
+      "glycemicIndex": 75,
+      "glycemicLoad": 22,
+      "servingSize": "1 medium serving (117g)"
+    },
+    {
+      "name": "chocolate",
+      "glycemicIndex": 40,
+      "glycemicLoad": 13,
+      "servingSize": "1 oz (28g)"
+    },
+    {
+      "name": "cake",
+      "glycemicIndex": 67,
+      "glycemicLoad": 27,
+      "servingSize": "1 slice (80g)"
+    },
+    {
+      "name": "cookie",
+      "glycemicIndex": 60,
+      "glycemicLoad": 12,
+      "servingSize": "1 cookie (16g)"
+    },
+    {
+      "name": "ice cream",
+      "glycemicIndex": 57,
+      "glycemicLoad": 6,
+      "servingSize": "1/2 cup (66g)"
+    },
+    {
+      "name": "oatmeal",
+      "glycemicIndex": 55,
+      "glycemicLoad": 13,
+      "servingSize": "1 cup cooked (234g)"
+    },
+    {
+      "name": "cereal",
+      "glycemicIndex": 77,
+      "glycemicLoad": 23,
+      "servingSize": "1 cup (30g)"
+    },
+    {
+      "name": "beans",
+      "glycemicIndex": 24,
+      "glycemicLoad": 6,
+      "servingSize": "1 cup cooked (177g)"
+    },
+    {
+      "name": "lentils",
+      "glycemicIndex": 29,
+      "glycemicLoad": 5,
+      "servingSize": "1 cup cooked (198g)"
+    },
+    {
+      "name": "quinoa",
+      "glycemicIndex": 53,
+      "glycemicLoad": 13,
+      "servingSize": "1 cup cooked (185g)"
+    },
+    {
+      "name": "avocado",
+      "glycemicIndex": 15,
+      "glycemicLoad": 0,
+      "servingSize": "1 medium (150g)"
+    },
+    {
+      "name": "strawberry",
+      "glycemicIndex": 40,
+      "glycemicLoad": 3,
+      "servingSize": "1 cup (144g)"
+    },
+    {
+      "name": "grape",
+      "glycemicIndex": 59,
+      "glycemicLoad": 11,
+      "servingSize": "1 cup (92g)"
+    }
+  ]
+}
+
+

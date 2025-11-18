@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Check glucose load by taking a picture of your food">
+    <title>Glucose Check</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4CAF50">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ Glucose Check</h1>
+            <p class="subtitle">Take a photo of your food to check glucose load</p>
+        </header>
+
+        <main>
+            <!-- Camera Section -->
+            <section id="camera-section" class="camera-section">
+                <div id="camera-preview" class="camera-preview" style="display: none;">
+                    <video id="video" autoplay playsinline></video>
+                    <canvas id="canvas" style="display: none;"></canvas>
+                </div>
+                
+                <div id="image-preview" class="image-preview" style="display: none;">
+                    <img id="captured-image" alt="Captured food">
+                </div>
+
+                <div class="controls">
+                    <button id="start-camera-btn" class="btn btn-primary">
+                        📷 Start Camera
+                    </button>
+                    <button id="capture-btn" class="btn btn-primary" style="display: none;">
+                        📸 Capture Photo
+                    </button>
+                    <button id="stop-camera-btn" class="btn btn-secondary" style="display: none;">
+                        Stop Camera
+                    </button>
+                    <input type="file" id="file-input" accept="image/*" style="display: none;">
+                    <button id="upload-btn" class="btn btn-secondary">
+                        📁 Upload Image
+                    </button>
+                </div>
+
+                <div id="analyze-btn-container" style="display: none;">
+                    <button id="analyze-btn" class="btn btn-success">
+                        🔍 Analyze Food
+                    </button>
+                </div>
+            </section>
+
+            <!-- Loading Section -->
+            <section id="loading-section" class="loading-section" style="display: none;">
+                <div class="spinner"></div>
+                <p>Analyzing your food...</p>
+            </section>
+
+            <!-- Results Section -->
+            <section id="results-section" class="results-section" style="display: none;">
+                <h2>Analysis Results</h2>
+                <div id="results-container"></div>
+                <button id="reset-btn" class="btn btn-primary">Take Another Photo</button>
+            </section>
+
+            <!-- Error Section -->
+            <section id="error-section" class="error-section" style="display: none;">
+                <div class="error-message">
+                    <p id="error-text"></p>
+                    <button id="error-close-btn" class="btn btn-secondary">Close</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Powered by Clarifai Food Recognition API</p>
+        </footer>
+    </div>
+
+    <script src="glucose-database.js"></script>
+    <script src="api-service.js"></script>
+    <script src="camera.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+
+
